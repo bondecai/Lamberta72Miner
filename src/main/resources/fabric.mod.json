@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "lamberta72miner",
+  "version": "${version}",
+  "name": "Lamberta72Miner",
+  "description": "Aesthetic automated mining bot for short-form content.",
+  "authors": [
+    "Me"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/lamberta72miner/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.lamberta72miner.Lamberta72Miner"
+    ],
+    "client": [
+      "com.lamberta72miner.Lamberta72MinerClient"
+    ]
+  },
+  "mixins": [
+    "lamberta72miner.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.1.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "suggests": {}
+}

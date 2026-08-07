@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "com.lamberta72miner.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+  ],
+  "client": [
+    "ClientTickMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
